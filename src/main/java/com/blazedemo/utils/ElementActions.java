@@ -100,4 +100,6 @@ public class ElementActions {
                 .executeScript(""" 
                         arguments[0].scrollIntoView({behaviour:"auto",block:"center",inline:"center"});""", findElement(locator));
     }
+
+    
 }
