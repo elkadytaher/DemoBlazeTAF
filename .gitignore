@@ -12,6 +12,9 @@ target/
 *.iml
 *.ipr
 .idea/
+.proxyai/
+AGENTS.md
+DemoBlazeTAF.iml
 
 ### Eclipse ###
 .apt_generated
@@ -36,4 +39,5 @@ build/
 .vscode/
 
 ### Mac OS ###
-.DS_Store
+.DS_StoreAGENTS.md
+PROXYAI.md
