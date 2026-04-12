@@ -8,7 +8,7 @@ public class LogsManager {
         return LogManager.getLogger(Thread.currentThread().getStackTrace()[3].getClassName());
     }
 
-    //info("errorMessage"+ " " +e.getMessage()); > //info("errorMessage",e.getMessage());
+    //instead of doing this info("errorMessage"+ " " +e.getMessage()); || we will send as multiple string  > //info("errorMessage",e.getMessage());
     public static void info(String... message) {
         logger().info(String.join(" ", message));
     }

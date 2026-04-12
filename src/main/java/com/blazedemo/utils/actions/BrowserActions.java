@@ -1,4 +1,4 @@
-package com.blazedemo.utils;
+package com.blazedemo.utils.actions;
 
 import com.blazedemo.utils.logs.LogsManager;
 import org.openqa.selenium.WebDriver;
