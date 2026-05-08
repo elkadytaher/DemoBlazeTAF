@@ -1,4 +1,4 @@
-package com.automationexercise.utils.report;
+package com.automationexercise.utils;
 
 import com.automationexercise.utils.dataReader.PropertyReader;
 
